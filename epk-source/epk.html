@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Almyr Jules | Electronic Press Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Geist:wght@300;400;500;600&display=block" rel="stylesheet">
+<style>
+  :root {
+    --charcoal: #15120f;
+    --charcoal-soft: #211c17;
+    --line: #3a3229;
+    --cream: #f7f0e4;
+    --cream-soft: #e0d3bd;
+    --muted: #b3a58f;
+    --gold: #cc9f5f;
+    --gold-bright: #f3d6a3;
+  }
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--charcoal); }
+  body {
+    color: var(--cream-soft);
+    font-family: "Geist", Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.55;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+  .page {
+    width: 8.5in;
+    height: 11in;
+    position: relative;
+    overflow: hidden;
+    background: var(--charcoal);
+    page-break-after: always;
+    break-after: page;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  .pad { padding: 0.6in 0.65in 0.5in; }
+  .eyebrow {
+    font-family: "Fraunces", serif;
+    font-size: 8.5pt;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  h1, h2, h3 { font-family: "Fraunces", serif; font-weight: 300; color: var(--cream); }
+  h2 { font-size: 24pt; line-height: 1.15; margin-top: 6pt; }
+  h3 { font-size: 13pt; font-weight: 400; }
+  .rule { height: 1px; background: var(--line); margin: 18pt 0; }
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .footer {
+    position: absolute; left: 0.65in; right: 0.65in; bottom: 0.32in;
+    display: flex; justify-content: space-between;
+    font-size: 7.5pt; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted);
+    border-top: 1px solid var(--line); padding-top: 7pt;
+  }
+  .footer b { color: var(--gold); font-weight: 500; }
+
+  /* Cover */
+  .cover-photo { position: absolute; inset: 0 0 3.35in 0; }
+  .cover-photo img { object-position: 50% 22%; }
+  .cover-fade {
+    position: absolute; left: 0; right: 0; bottom: 3.35in; height: 2.2in;
+    background: linear-gradient(to bottom, rgba(21,18,15,0), var(--charcoal));
+  }
+  .cover-text { position: absolute; left: 0.65in; right: 0.65in; bottom: 0.6in; }
+  .cover-text h1 {
+    font-size: 54pt; line-height: 1; letter-spacing: 0.02em;
+    color: var(--gold-bright); margin-top: 8pt;
+  }
+  .cover-text .genre {
+    font-family: "Fraunces", serif; font-size: 15pt; font-style: italic;
+    color: var(--cream); margin-top: 8pt;
+  }
+  .facts {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 14pt;
+    margin-top: 22pt; padding-top: 16pt; border-top: 1px solid var(--line);
+  }
+  .facts .label {
+    font-family: "Fraunces", serif; font-size: 7pt; letter-spacing: 0.3em;
+    text-transform: uppercase; color: var(--gold);
+  }
+  .facts .value { font-size: 9.5pt; color: var(--cream-soft); margin-top: 4pt; line-height: 1.4; }
+
+  /* Bio */
+  .bio-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 0.4in; margin-top: 18pt; }
+  .bio-grid p + p { margin-top: 9pt; }
+  .bio-photo { height: 5.1in; border-radius: 10pt; overflow: hidden; }
+  blockquote {
+    margin-top: 20pt; padding-left: 14pt; border-left: 2px solid var(--gold);
+    font-family: "Fraunces", serif; font-style: italic; font-size: 12.5pt;
+    line-height: 1.45; color: var(--cream);
+  }
+  blockquote cite {
+    display: block; margin-top: 6pt; font-family: "Geist", sans-serif;
+    font-style: normal; font-size: 7.5pt; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  .highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14pt; }
+  .card {
+    background: var(--charcoal-soft); border: 1px solid var(--line);
+    border-radius: 10pt; padding: 12pt 14pt;
+  }
+  .card .label {
+    font-family: "Fraunces", serif; font-size: 7pt; letter-spacing: 0.3em;
+    text-transform: uppercase; color: var(--gold);
+  }
+  .card p { margin-top: 5pt; font-size: 9.5pt; line-height: 1.45; }
+
+  /* Music */
+  .feature { display: grid; grid-template-columns: 2.6in 1fr; gap: 0.35in; margin-top: 18pt; align-items: center; }
+  .feature .art { height: 2.6in; border-radius: 8pt; overflow: hidden; box-shadow: 0 10pt 30pt rgba(0,0,0,0.5); }
+  .feature h3 { font-size: 20pt; font-weight: 300; margin-top: 4pt; }
+  .feature p { margin-top: 8pt; }
+  .links { margin-top: 12pt; display: flex; flex-wrap: wrap; gap: 8pt; }
+  .pill {
+    display: inline-block; border: 1px solid var(--gold); color: var(--gold-bright);
+    border-radius: 999pt; padding: 4pt 11pt; font-size: 7.5pt;
+    letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500;
+  }
+  .single { display: grid; grid-template-columns: 1.25in 1fr; gap: 0.25in; align-items: center; }
+  .single .art { height: 1.25in; border-radius: 6pt; overflow: hidden; }
+  .disc { list-style: none; }
+  .disc li { padding: 7pt 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12pt; }
+  .disc li:last-child { border-bottom: 0; }
+  .disc .t { color: var(--cream); }
+  .disc .d { color: var(--muted); font-size: 9pt; text-align: right; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4in; }
+  .videos li { padding: 6pt 0; border-bottom: 1px solid var(--line); list-style: none; }
+  .videos li:last-child { border-bottom: 0; }
+  .videos a { color: var(--cream); }
+  .videos .u { display: block; font-size: 7.5pt; color: var(--gold); letter-spacing: 0.06em; }
+
+  /* Live */
+  .live-photo { height: 4.2in; border-radius: 10pt; overflow: hidden; margin-top: 16pt; }
+  .live-photo img { object-position: 50% 35%; }
+  .formats { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; margin-top: 16pt; }
+  .formats ul { list-style: none; margin-top: 6pt; font-size: 9.5pt; }
+  .formats li { padding: 2pt 0; }
+  .formats .sub { font-size: 7.5pt; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-top: 2pt; }
+
+  /* Photos + contact */
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8pt; margin-top: 14pt; }
+  .gallery div { height: 2.45in; border-radius: 8pt; overflow: hidden; }
+  .gallery .wide { grid-column: span 2; }
+  .contact {
+    margin-top: 22pt; background: var(--charcoal-soft); border: 1px solid var(--line);
+    border-radius: 12pt; padding: 20pt 22pt; display: grid; grid-template-columns: 1.2fr 1fr; gap: 0.35in;
+  }
+  .contact .email { font-family: "Fraunces", serif; font-size: 15pt; color: var(--gold-bright); margin-top: 6pt; }
+  .contact .site { font-size: 10pt; color: var(--cream); margin-top: 4pt; }
+  .socials { list-style: none; font-size: 9.5pt; }
+  .socials li { padding: 3pt 0; display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); }
+  .socials li:last-child { border-bottom: 0; }
+  .socials span { color: var(--muted); }
+  .socials a { color: var(--cream); }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<section class="page">
+  <div class="cover-photo"><img src="img/portrait-studio.jpg" alt=""></div>
+  <div class="cover-fade"></div>
+  <div class="cover-text">
+    <p class="eyebrow">Electronic Press Kit</p>
+    <h1>Almyr Jules</h1>
+    <p class="genre">Contemporary R&amp;B · Soul</p>
+    <div class="facts">
+      <div><p class="label">Based in</p><p class="value">Ottawa, Ontario, Canada</p></div>
+      <div><p class="label">New album</p><p class="value">Essentials Vol. 1, 13 tracks, out now</p></div>
+      <div><p class="label">Latest single</p><p class="value">“Starlight” (March 2026)</p></div>
+      <div><p class="label">Live</p><p class="value">Solo, acoustic duo or five-piece band</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Bio -->
+<section class="page pad">
+  <p class="eyebrow">Biography</p>
+  <h2>Contemporary R&amp;B and soul from Ottawa</h2>
+  <div class="bio-grid">
+    <div>
+      <p>Almyr Jules is a singer, songwriter and guitarist from Ottawa making contemporary R&amp;B and soul. Think Allen Stone’s grit, Leon Bridges’ vintage warmth and Bruno Mars’ feel for a groove.</p>
+      <p>His sound is soul at the core, with modern R&amp;B rhythms, a little funk, and a voice that does the heavy lifting. He writes about love, longing and second chances, and he sings them like he means it.</p>
+      <p>Live, he reads the room. A solo set with just his guitar feels like a conversation; a full band night ends on the dance floor.</p>
+      <p>Start with <em>Essentials Vol. 1</em>: 13 songs from 2020 to 2026, including “Starlight,” “If You Come Back For More” and his collaborations with JW-Jones and Jahmeema.</p>
+      <p>He also worked as a musician on the OWN film <em>Song and Story: Amazing Grace</em>.</p>
+      <blockquote>
+        “Almyr’s music is a seamless fusion of nostalgia and contemporary flair. With his velvety vocals and emotive lyrics, he effortlessly transports listeners.”
+        <cite>Certified Bop</cite>
+      </blockquote>
+    </div>
+    <div class="bio-photo"><img src="img/portrait-chair.jpg" alt=""></div>
+  </div>
+  <div class="rule"></div>
+  <div class="highlights">
+    <div class="card"><p class="label">Sounds like</p><p>Allen Stone, Leon Bridges, Bruno Mars</p></div>
+    <div class="card"><p class="label">Selected stages</p><p>CityFolk Festival, Indie Week Canada, Rogers TV Encore Ottawa, Rainbow Bistro</p></div>
+    <div class="card"><p class="label">Screen</p><p>Musician on the OWN film <em>Song and Story: Amazing Grace</em></p></div>
+  </div>
+  <div class="footer"><span><b>Almyr Jules</b> · Press Kit</span><span>almyrjules.ca</span></div>
+</section>
+
+<!-- 3. Music + videos -->
+<section class="page pad">
+  <p class="eyebrow">Music</p>
+  <h2>Start with Essentials Vol. 1</h2>
+  <div class="feature">
+    <div class="art"><img src="img/cover-essentials-vol-1.jpg" alt=""></div>
+    <div>
+      <p class="eyebrow">Album · July 2026</p>
+      <h3>Essentials Vol. 1</h3>
+      <p>Thirteen songs from 2020 to 2026 in one place: the singles, the slow burners and the collaborations with JW-Jones and Jahmeema. The best introduction to Almyr’s music.</p>
+      <div class="links">
+        <a class="pill" href="https://open.spotify.com/album/4YI929G3Wyx605RziwMCwL">Spotify</a>
+        <a class="pill" href="https://music.apple.com/ca/album/essentials/6786681478">Apple Music</a>
+      </div>
+    </div>
+  </div>
+  <div class="rule"></div>
+  <div class="two">
+    <div class="single">
+      <div class="art"><img src="img/cover-starlight.jpg" alt=""></div>
+      <div>
+        <p class="eyebrow">Latest single</p>
+        <h3 style="font-size:16pt;font-weight:300;margin-top:3pt">Starlight</h3>
+        <p style="font-size:9pt;color:var(--muted);margin-top:2pt">March 2026</p>
+      </div>
+    </div>
+    <ul class="disc">
+      <li><span class="t">Essentials Vol. 1</span><span class="d">Album, Jul 2026</span></li>
+      <li><span class="t">Starlight</span><span class="d">Single, Mar 2026</span></li>
+      <li><span class="t">If You Come Back For More</span><span class="d">Single, Jun 2025</span></li>
+      <li><span class="t">The Beginning</span><span class="d">Single + video</span></li>
+      <li><span class="t">Levels</span><span class="d">EP, ft. JW-Jones, Jahmeema</span></li>
+    </ul>
+  </div>
+  <div class="rule"></div>
+  <p class="eyebrow">Videos</p>
+  <div class="two" style="margin-top:8pt">
+    <ul class="videos">
+      <li><a href="https://www.youtube.com/watch?v=1ma9xgX7N70">What Am I Supposed To Do</a><span class="u">Official music video</span></li>
+      <li><a href="https://www.youtube.com/watch?v=rwi6kW0ZnaU">The Beginning</a><span class="u">Official music video</span></li>
+      <li><a href="https://www.youtube.com/watch?v=A9anHb_BC3g">Don’t Go</a><span class="u">Official lyric video</span></li>
+    </ul>
+    <ul class="videos">
+      <li><a href="https://www.youtube.com/watch?v=2ybRAMF1sJ8">Take A Little Time</a><span class="u">Live on Rogers TV Encore Ottawa</span></li>
+      <li><a href="https://www.youtube.com/watch?v=zpjI7A4CaGg">Because Of You</a><span class="u">Live at CityFolk Festival</span></li>
+      <li><a href="https://www.youtube.com/watch?v=EP-jv7I0B10">If You Come Back For More</a><span class="u">Live at Irene’s Pub</span></li>
+    </ul>
+  </div>
+  <p style="margin-top:10pt;font-size:9pt;color:var(--muted)">More music videos and full live sets at almyrjules.ca/videos</p>
+  <div class="footer"><span><b>Almyr Jules</b> · Press Kit</span><span>almyrjules.ca</span></div>
+</section>
+
+<!-- 4. Live -->
+<section class="page pad">
+  <p class="eyebrow">Live</p>
+  <h2>Performance and lineup</h2>
+  <p style="margin-top:10pt;max-width:6in">Almyr plays regularly across Ottawa, including a brunch residency at Angelina’s Restaurant on the first and third Sunday of each month. He books as a solo act, an acoustic duo, or with his five-piece band, and shapes the set to the room.</p>
+  <div class="live-photo"><img src="img/live-festival-1.jpg" alt=""></div>
+  <div class="formats">
+    <div class="card">
+      <h3>Full Band</h3>
+      <p class="sub">5-piece</p>
+      <ul>
+        <li>Lead vocals and guitar: Almyr Jules</li>
+        <li>Lead guitar</li>
+        <li>Keyboards</li>
+        <li>Bass</li>
+        <li>Drums</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Acoustic Set</h3>
+      <p class="sub">Solo or duo</p>
+      <ul>
+        <li>Vocals and guitar: Almyr Jules</li>
+        <li>Optional second guitar or keys</li>
+      </ul>
+      <p style="margin-top:8pt">Suits listening rooms, brunch and dinner service, and smaller venues.</p>
+    </div>
+  </div>
+  <p style="margin-top:14pt">A technical rider and stage plot are available on request for each format.</p>
+  <div class="footer"><span><b>Almyr Jules</b> · Press Kit</span><span>almyrjules.ca</span></div>
+</section>
+
+<!-- 5. Photos + contact -->
+<section class="page pad">
+  <p class="eyebrow">Press Photos</p>
+  <h2>Photo gallery</h2>
+  <div class="gallery">
+    <div class="wide"><img src="img/live-club-1.jpg" alt=""></div>
+    <div><img src="img/portrait-noir.jpg" alt=""></div>
+    <div><img src="img/portrait-press.jpg" alt=""></div>
+    <div class="wide"><img src="img/band-group.jpg" alt=""></div>
+  </div>
+  <p style="margin-top:10pt;font-size:9pt;color:var(--muted)">High-resolution photos are available on request.</p>
+
+  <div class="contact">
+    <div>
+      <p class="eyebrow">Booking and Press</p>
+      <h3 style="margin-top:8pt">For bookings, press and collaborations, email Almyr directly.</h3>
+      <p class="email"><a href="mailto:almyrjulesofficial@gmail.com">almyrjulesofficial@gmail.com</a></p>
+      <p class="site"><a href="https://www.almyrjules.ca">almyrjules.ca</a></p>
+    </div>
+    <ul class="socials">
+      <li><span>Spotify</span><a href="https://open.spotify.com/artist/37LBYSSXZ7vcfYK6cPa1JF">Almyr Jules</a></li>
+      <li><span>Apple Music</span><a href="https://music.apple.com/ca/artist/almyr-jules/1391490018">Almyr Jules</a></li>
+      <li><span>Instagram</span><a href="https://instagram.com/almyrjules">@almyrjules</a></li>
+      <li><span>TikTok</span><a href="https://www.tiktok.com/@almyrjules">@almyrjules</a></li>
+      <li><span>YouTube</span><a href="https://www.youtube.com/channel/UCIU_iJZz-TPY7s7S-dWDl7Q">Almyr Jules</a></li>
+    </ul>
+  </div>
+  <div class="footer"><span><b>Almyr Jules</b> · Press Kit</span><span>almyrjules.ca</span></div>
+</section>
+
+</body>
+</html>

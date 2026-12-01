@@ -50,7 +50,7 @@ export default function EPKPage() {
       <div className="mt-8 flex flex-wrap gap-4">
         <a
           href="/epk/almyr-jules-epk.pdf"
-          download
+          download="Almyr-Jules-EPK.pdf"
           className="btn-gold rounded-full px-8 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-charcoal"
         >
           Download EPK (PDF)
@@ -295,6 +295,13 @@ export default function EPKPage() {
           For bookings, press and collaborations, email Almyr directly.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <a
+            href="/epk/almyr-jules-epk.pdf"
+            download="Almyr-Jules-EPK.pdf"
+            className="rounded-full border border-gold px-8 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-gold transition-colors hover:bg-gold hover:text-charcoal"
+          >
+            Download EPK (PDF)
+          </a>
           <a
             href={`mailto:${BOOKING_EMAIL}`}
             className="btn-gold rounded-full px-8 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-charcoal"
